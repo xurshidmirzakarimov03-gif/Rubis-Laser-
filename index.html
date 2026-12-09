@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rubis Laser Studio — лазерная эпиляция для девушек в Ташкенте</title>
+  <meta name="description" content="Rubis Laser Studio — лазерная эпиляция только для девушек. Премиальный аппарат VelWatt (США), гарантия результата. Ташкент, Кичик Мирабад, 6." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== SVG-спрайт: логотип и искра бренда ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="spark" viewBox="792 430 122 140">
+        <path fill="currentColor" d="M852 434 C856 465 868 488 903 495 C910 496 910 500 903 502 C870 508 859 529 855 560 C854 565 851 565 850 560 C846 529 834 508 802 502 C795 501 795 496 803 495 C835 489 847 466 850 436 C850 434 851 434 852 434 Z" />
+        <path fill="#FFD7E7" d="M853 459 C856 478 865 491 887 497 C892 498 892 500 887 501 C866 507 858 520 854 539 C853 543 852 543 851 539 C848 520 839 507 819 501 C814 500 814 498 819 497 C840 491 849 478 852 459 Z" />
+      </symbol>
+
+      <symbol id="logo" viewBox="195 420 870 460">
+        <g fill="currentColor">
+          <path d="M852 434 C856 465 868 488 903 495 C910 496 910 500 903 502 C870 508 859 529 855 560 C854 565 851 565 850 560 C846 529 834 508 802 502 C795 501 795 496 803 495 C835 489 847 466 850 436 C850 434 851 434 852 434 Z" />
+          <path fill-rule="evenodd" d="M321 461 C365 461 398 468 423 485 C440 497 448 516 448 536 C448 575 425 602 390 613 C374 618 360 620 347 622 C368 627 385 637 403 655 C423 675 440 699 460 722 C488 756 516 777 552 777 C576 777 596 769 619 759 C622 758 624 761 621 763 C598 780 573 788 542 788 C505 788 477 778 453 760 C430 743 413 721 397 701 L362 658 C349 641 338 628 323 624 C314 622 303 622 293 622 L293 704 C293 721 300 730 330 733 C333 734 333 737 330 737 L210 737 C207 737 207 733 211 733 C238 730 248 722 248 697 L248 499 C248 482 242 476 233 478 L210 481 C206 482 206 478 210 477 C244 470 280 463 321 461 Z M306 469 C339 468 361 473 378 488 C391 499 397 516 397 537 C397 586 367 615 322 615 L293 615 L293 471 C297 470 301 469 306 469 Z" />
+          <path d="M616 565 C620 565 623 567 623 571 L623 713 C623 723 628 728 640 728 C644 728 643 731 639 732 C628 737 617 740 608 738 C597 736 590 729 588 716 C574 733 559 743 535 743 C496 743 474 724 474 690 L474 599 C474 590 468 588 456 592 C452 593 452 589 456 588 L505 567 C510 565 512 568 512 573 L512 688 C512 715 523 728 542 728 C561 728 575 718 586 704 L586 595 C586 589 581 587 567 588 C564 588 564 585 568 584 L611 566 C613 565 615 565 616 565 Z" />
+          <path fill-rule="evenodd" d="M696 478 C701 480 700 491 700 503 L700 596 C712 582 730 571 751 571 C800 571 831 606 831 657 C831 709 800 743 749 743 C728 743 710 738 691 728 C684 733 675 740 665 744 C662 744 661 742 661 737 L661 515 C661 508 656 505 646 506 L640 506 C638 504 640 503 645 501 L691 480 C693 479 695 478 696 478 Z M734 585 C713 589 700 604 700 629 L700 716 C713 730 729 736 747 736 C772 736 788 710 788 663 C788 613 774 585 750 585 C744 585 739 585 734 585 Z" />
+          <path d="M883 565 C888 564 891 567 891 572 L891 713 C891 728 896 733 912 735 C914 735 914 739 912 739 L831 739 C830 739 830 736 832 736 C849 735 854 729 854 713 L854 597 C854 589 850 587 843 588 L835 589 C832 589 833 586 836 584 L878 566 C880 565 882 565 883 565 Z" />
+          <path d="M971 563 C997 562 1020 568 1037 578 L1037 622 L1034 622 C1031 592 1009 570 978 570 C962 570 952 579 952 593 C952 611 969 621 997 634 C1033 650 1051 667 1051 694 C1051 725 1028 744 986 744 C962 744 940 738 921 728 L920 678 C920 675 924 675 925 680 C931 716 951 737 983 737 C1005 737 1018 726 1018 708 C1018 689 1002 679 972 666 C937 651 920 634 920 609 C920 582 941 564 971 563 Z" />
+          <path d="m 324.33099,831.571 h -4.743 v 37.179 h 23.103 v -4.182 h -18.36 z" />
+          <path d="m 392.35402,857.581 3.825,11.169 h 5.304 l -13.056,-37.179 h -6.12 l -13.26,37.179 h 5.049 l 3.927,-11.169 z m -1.326,-3.978 h -11.832 l 6.12,-16.932 z" />
+          <path d="m 454.91997,842.485 c 0,-2.55 -0.153,-3.264 -0.969,-4.998 -2.04,-4.284 -6.375,-6.528 -12.648,-6.528 -8.16,0 -13.209,4.182 -13.209,10.914 0,4.539 2.397,7.395 7.293,8.67 l 9.231,2.448 c 4.743,1.224 6.834,3.111 6.834,6.018 0,1.989 -1.071,4.029 -2.652,5.151 -1.479,1.071 -3.825,1.581 -6.834,1.581 -4.08,0 -6.783,-0.969 -8.568,-3.111 -1.377,-1.632 -1.989,-3.417 -1.938,-5.712 h -4.488 c 0.051,3.417 0.714,5.661 2.193,7.701 2.55,3.519 6.834,5.304 12.495,5.304 4.437,0 8.058,-1.02 10.455,-2.856 2.499,-1.989 4.08,-5.304 4.08,-8.517 0,-4.59 -2.856,-7.956 -7.905,-9.333 l -9.333,-2.499 c -4.488,-1.224 -6.12,-2.652 -6.12,-5.508 0,-3.774 3.315,-6.273 8.313,-6.273 5.916,0 9.231,2.652 9.282,7.548 z" />
+          <path d="m 491.37396,851.818 h 20.247 v -4.182 h -20.247 v -11.883 h 21.012 v -4.182 h -25.755 v 37.179 h 26.673 v -4.182 h -21.93 z" />
+          <path d="m 549.04395,852.736 h 12.24 c 4.233,0 6.12,2.04 6.12,6.63 l -0.051,3.315 c 0,2.295 0.408,4.539 1.071,6.069 h 5.763 v -1.173 c -1.785,-1.224 -2.142,-2.55 -2.244,-7.497 -0.051,-6.12 -1.02,-7.956 -5.049,-9.69 4.182,-2.091 5.865,-4.59 5.865,-8.874 0,-6.426 -3.978,-9.945 -11.322,-9.945 h -17.136 v 37.179 h 4.743 z m 0,-4.182 v -12.801 h 11.475 c 2.652,0 4.182,0.408 5.355,1.428 1.275,1.071 1.938,2.754 1.938,4.947 0,4.437 -2.244,6.426 -7.293,6.426 z" />
+          <path d="m 667.95395,842.485 c 0,-2.55 -0.153,-3.264 -0.969,-4.998 -2.04,-4.284 -6.375,-6.528 -12.648,-6.528 -8.16,0 -13.209,4.182 -13.209,10.914 0,4.539 2.397,7.395 7.293,8.67 l 9.231,2.448 c 4.743,1.224 6.834,3.111 6.834,6.018 0,1.989 -1.071,4.029 -2.652,5.151 -1.479,1.071 -3.825,1.581 -6.834,1.581 -4.08,0 -6.783,-0.969 -8.568,-3.111 -1.377,-1.632 -1.989,-3.417 -1.938,-5.712 h -4.488 c 0.051,3.417 0.714,5.661 2.193,7.701 2.55,3.519 6.834,5.304 12.495,5.304 4.437,0 8.058,-1.02 10.455,-2.856 2.499,-1.989 4.08,-5.304 4.08,-8.517 0,-4.59 -2.856,-7.956 -7.905,-9.333 l -9.333,-2.499 c -4.488,-1.224 -6.12,-2.652 -6.12,-5.508 0,-3.774 3.315,-6.273 8.313,-6.273 5.916,0 9.231,2.652 9.282,7.548 z" />
+          <path d="m 711.64997,835.753 h 12.189 v -4.182 h -29.172 v 4.182 h 12.24 v 32.997 h 4.743 z" />
+          <path d="m 775.644,831.571 v 26.112 c 0,4.998 -3.621,8.058 -9.588,8.058 -2.754,0 -4.998,-0.663 -6.783,-1.938 -1.836,-1.428 -2.703,-3.315 -2.703,-6.12 v -26.112 h -4.743 v 26.112 c 0,7.548 5.406,12.24 14.229,12.24 8.721,0 14.331,-4.794 14.331,-12.24 v -26.112 z" />
+          <path d="m 812.35302,868.75 h 14.331 c 9.384,0 15.147,-7.038 15.147,-18.615 0,-11.526 -5.712,-18.564 -15.147,-18.564 h -14.331 z m 4.743,-4.182 v -28.815 h 8.772 c 7.344,0 11.22,4.947 11.22,14.433 0,9.435 -3.876,14.382 -11.22,14.382 z" />
+          <path d="m 878.03004,831.571 h -4.794 v 37.179 h 4.794 z" />
+          <path d="m 925.65302,830.959 c -10.659,0 -17.901,7.854 -17.901,19.482 0,11.679 7.191,19.482 17.952,19.482 4.539,0 8.517,-1.377 11.526,-3.927 4.029,-3.417 6.426,-9.18 6.426,-15.249 0,-11.985 -7.089,-19.788 -18.003,-19.788 z m 0,4.182 c 8.058,0 13.26,6.069 13.26,15.504 0,8.976 -5.355,15.096 -13.209,15.096 -7.956,0 -13.209,-6.12 -13.209,-15.3 0,-9.18 5.253,-15.3 13.158,-15.3 z" />
+        </g>
+        <path fill="#FFD7E7" d="M853 459 C856 478 865 491 887 497 C892 498 892 500 887 501 C866 507 858 520 854 539 C853 543 852 543 851 539 C848 520 839 507 819 501 C814 500 814 498 819 497 C840 491 849 478 852 459 Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Прелоадер -->
+  <div class="preloader" id="preloader">
+    <svg class="preloader__logo" viewBox="0 0 870 460"><use href="#logo" width="870" height="460" /></svg>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+
+  <!-- Свечение за курсором -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="header" id="header">
+    <div class="promo" id="promo">
+      <div class="container promo__inner">
+        <span class="promo__tag" data-i18n="promo.tag">Акция</span>
+        <span class="promo__text" data-i18n-html="promo.text">Всё тело — <b>599 000 сум</b> · Любые 5 зон — <b>499 000 сум</b></span>
+        <a href="#booking" class="promo__link" data-i18n="promo.link">Записаться →</a>
+        <button class="promo__close" id="promoClose" aria-label="close">×</button>
+      </div>
+    </div>
+
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Rubis Laser Studio">
+        <svg viewBox="0 0 870 460"><use href="#logo" width="870" height="460" /></svg>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" data-i18n="nav.about">О студии</a>
+        <a href="#zones" data-i18n="nav.zones">Зоны</a>
+        <a href="#device" data-i18n="nav.device">Аппарат</a>
+        <a href="#prices" data-i18n="nav.prices">Цены</a>
+        <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+        <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" id="lang">
+          <button class="lang__btn is-active" data-lang="ru">RU</button>
+          <button class="lang__btn" data-lang="uz">UZ</button>
+          <span class="lang__pill"></span>
+        </div>
+        <a href="#booking" class="btn btn--small btn--primary header__cta" data-i18n="cta.book">Записаться</a>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__silk">
+        <span class="silk silk--1"></span>
+        <span class="silk silk--2"></span>
+        <span class="silk silk--3"></span>
+      </div>
+      <div class="sparkles" id="sparkles"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="badge reveal">
+            <span class="badge__dot"></span>
+            <span data-i18n="hero.badge">Только для девушек · Ташкент</span>
+          </div>
+          <h1 class="hero__title reveal" data-delay="100">
+            <span data-i18n="hero.title1">Шёлковая</span><br />
+            <em class="shimmer" data-i18n="hero.title2">гладкость</em><br />
+            <span data-i18n="hero.title3">вашей кожи</span>
+          </h1>
+          <p class="hero__text reveal" data-delay="200" data-i18n="hero.text">
+            Лазерная эпиляция на премиальном американском аппарате VelWatt. Без бритвы, вросших волос и раздражения — только нежная, гладкая кожа.
+          </p>
+
+          <ul class="checks reveal" data-delay="250">
+            <li data-i18n="check.1">Гарантия результата или вернём деньги</li>
+            <li data-i18n="check.2">Бесплатная консультация и анализ кожи</li>
+          </ul>
+
+          <div class="hero__buttons reveal" data-delay="300">
+            <a href="#booking" class="btn btn--primary btn--glow magnetic">
+              <span data-i18n="cta.bookFree">Записаться бесплатно</span>
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#prices" class="btn btn--ghost" data-i18n="cta.prices">Смотреть цены</a>
+          </div>
+
+          <div class="hero__stats reveal" data-delay="400">
+            <div class="stat">
+              <b><span class="counter" data-to="599000">0</span></b>
+              <span data-i18n="stats.body">сум — всё тело</span>
+            </div>
+            <div class="stat">
+              <b><span class="counter" data-to="499000">0</span></b>
+              <span data-i18n="stats.zones">сум — любые 5 зон</span>
+            </div>
+            <div class="stat">
+              <b><span class="counter" data-to="100">0</span>%</b>
+              <span data-i18n="stats.women">женская студия</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Визуал: кожа, по которой проходит лазер и делает её гладкой -->
+        <div class="hero__visual reveal" data-delay="200">
+          <div class="skin-orb" id="skinOrb">
+            <div class="skin-orb__ring skin-orb__ring--1"></div>
+            <div class="skin-orb__ring skin-orb__ring--2"></div>
+            <div class="skin-orb__core">
+              <div class="skin-orb__skin"></div>
+              <svg class="skin-orb__hairs" id="orbHairs" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+              <div class="skin-orb__gloss"></div>
+              <div class="skin-orb__sheen"></div>
+              <div class="laser"><span></span></div>
+            </div>
+
+            <div class="float-card float-card--1">
+              <span class="float-card__icon"><svg viewBox="0 0 122 140"><use href="#spark" width="122" height="140" /></svg></span>
+              <div>
+                <b data-i18n="float.1t">Только девушки</b>
+                <small data-i18n="float.1s">уютно и деликатно</small>
+              </div>
+            </div>
+            <div class="float-card float-card--2">
+              <span class="float-card__icon">❄</span>
+              <div>
+                <b data-i18n="float.2t">Мощное охлаждение</b>
+                <small data-i18n="float.2s">комфортная процедура</small>
+              </div>
+            </div>
+            <div class="float-card float-card--3">
+              <span class="float-card__icon">✓</span>
+              <div>
+                <b data-i18n="float.3t">Гарантия</b>
+                <small data-i18n="float.3s">или вернём деньги</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="hero__wave" viewBox="0 0 2880 160" preserveAspectRatio="none">
+        <path class="w1" d="M0,70 C240,120 480,20 720,70 C960,120 1200,20 1440,70 C1680,120 1920,20 2160,70 C2400,120 2640,20 2880,70 V160 H0 Z" />
+        <path class="w2" d="M0,95 C240,135 480,55 720,95 C960,135 1200,55 1440,95 C1680,135 1920,55 2160,95 C2400,135 2640,55 2880,95 V160 H0 Z" />
+      </svg>
+    </section>
+
+    <!-- ===== БЕГУЩАЯ СТРОКА ===== -->
+    <div class="marquee">
+      <div class="marquee__track" id="marquee"></div>
+    </div>
+
+    <!-- ===== О СТУДИИ ===== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal" data-i18n="about.eyebrow">Почему Rubis</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="about.title">Важен не только аппарат, но и <em>забота</em></h2>
+        </div>
+
+        <div class="features">
+          <article class="feature reveal tilt" data-delay="0">
+            <div class="feature__icon">
+              <svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="12" /><path d="M30 30l12 12" /><path d="M16 21h10M21 16v10" /></svg>
+            </div>
+            <h3 data-i18n="f.1t">Анализ кожи и волос</h3>
+            <p data-i18n="f.1d">Перед процедурой проверяем кожу и волоски специальным анализатором — и только потом подбираем настройки.</p>
+          </article>
+          <article class="feature reveal tilt" data-delay="100">
+            <div class="feature__icon">
+              <svg viewBox="0 0 48 48"><path d="M8 24h32M24 8v32M13 13l22 22M35 13L13 35" /><circle cx="24" cy="24" r="5" /></svg>
+            </div>
+            <h3 data-i18n="f.2t">Индивидуальные параметры</h3>
+            <p data-i18n="f.2d">Настраиваем лазер под ваш тип кожи и волос. Для нас важна не скорость, а ваша безопасность и результат.</p>
+          </article>
+          <article class="feature reveal tilt" data-delay="200">
+            <div class="feature__icon">
+              <svg viewBox="0 0 48 48"><path d="M24 4l16 6v12c0 10-7 18-16 22-9-4-16-12-16-22V10z" /><path d="M17 24l5 5 9-10" /></svg>
+            </div>
+            <h3 data-i18n="f.3t">Гарантия результата</h3>
+            <p data-i18n="f.3d">Уверены в своей работе: если результата не будет — вернём деньги.</p>
+          </article>
+          <article class="feature reveal tilt" data-delay="300">
+            <div class="feature__icon">
+              <svg viewBox="0 0 48 48"><path d="M24 42s-15-9-15-21a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 12-15 21-15 21z" /></svg>
+            </div>
+            <h3 data-i18n="f.4t">Только девушки</h3>
+            <p data-i18n="f.4d">Женское пространство, где спокойно и уютно. Каждую зону обрабатываем бережно и равномерно.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ДО / ПОСЛЕ ===== -->
+    <section class="section compare-section">
+      <div class="container compare-wrap">
+        <div class="section__head section__head--left">
+          <span class="eyebrow reveal" data-i18n="ba.eyebrow">До / После</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="ba.title">Почувствуйте <em>разницу</em></h2>
+          <p class="reveal" data-delay="200" data-i18n="ba.text">Потяните ползунок и посмотрите, как меняется кожа после курса лазерной эпиляции: никаких колючек, тёмных точек и вросших волос.</p>
+          <ul class="checks checks--dark reveal" data-delay="300">
+            <li data-i18n="ba.c1">Нет раздражения после бритья</li>
+            <li data-i18n="ba.c2">Нет вросших волос и тёмных следов</li>
+            <li data-i18n="ba.c3">Кожа гладкая надолго</li>
+          </ul>
+        </div>
+
+        <div class="compare reveal" data-delay="150" id="compare">
+          <div class="compare__side compare__side--before">
+            <div class="compare__skin"></div>
+            <svg class="compare__hairs" id="compareHairs" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+            <span class="compare__label compare__label--left" data-i18n="ba.before">До</span>
+          </div>
+          <div class="compare__side compare__side--after" id="compareAfter">
+            <div class="compare__skin compare__skin--smooth"></div>
+            <div class="compare__shine"></div>
+            <span class="compare__label compare__label--right" data-i18n="ba.after">После</span>
+          </div>
+          <div class="compare__handle" id="compareHandle"><span>‹ ›</span></div>
+          <input type="range" min="0" max="100" value="50" class="compare__range" id="compareRange" aria-label="before / after" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЗОНЫ: собери 5 ===== -->
+    <section class="section zones-section" id="zones">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal" data-i18n="zones.eyebrow">Конструктор</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="zones.title">Соберите <em>свои 5 зон</em></h2>
+          <p class="section__sub reveal" data-delay="150" data-i18n="zones.sub">Отметьте любые 5 зон — и комплекс обойдётся всего в 499 000 сум.</p>
+        </div>
+
+        <div class="builder reveal" data-delay="200">
+          <div class="chips" id="chips"><!-- из JS --></div>
+
+          <div class="builder__panel" id="builderPanel">
+            <div class="ring">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="52" class="ring__bg" />
+                <circle cx="60" cy="60" r="52" class="ring__fg" id="ringFg" />
+              </svg>
+              <div class="ring__num"><b id="ringNum">0</b><small>/ 5</small></div>
+            </div>
+            <div class="builder__info">
+              <p class="builder__hint" id="builderHint" data-i18n="zones.hint0">Выберите зоны</p>
+              <div class="builder__price"><b>499 000</b> <small data-i18n="currency">сум</small></div>
+              <a href="#booking" class="btn btn--primary btn--block" id="builderBtn" data-i18n="zones.btn">Записаться на 5 зон</a>
+              <button class="builder__reset" id="builderReset" data-i18n="zones.reset">Сбросить</button>
+            </div>
+          </div>
+        </div>
+        <p class="zones__alt reveal" data-i18n-html="zones.alt">Хотите все зоны сразу? <a href="#prices">Всё тело — 599 000 сум →</a></p>
+      </div>
+    </section>
+
+    <!-- ===== АППАРАТ ===== -->
+    <section class="section device" id="device">
+      <div class="container device__inner">
+        <div class="device__visual reveal">
+          <div class="device__orbit">
+            <span class="device__dot d1"></span>
+            <span class="device__dot d2"></span>
+            <span class="device__dot d3"></span>
+          </div>
+          <div class="device__name">
+            <span class="device__flag">🇺🇸 USA</span>
+            <b class="device__word">VelWatt</b>
+            <span class="device__beam"></span>
+          </div>
+        </div>
+
+        <div class="device__content">
+          <span class="eyebrow eyebrow--light reveal" data-i18n="device.eyebrow">Наш аппарат</span>
+          <h2 class="section__title section__title--light reveal" data-delay="100" data-i18n-html="device.title">Почему мы выбрали <em>VelWatt</em></h2>
+          <p class="device__text reveal" data-delay="150" data-i18n="device.text">Премиальный американский лазер. Для нас важны детали: охлаждение, насадки для разных зон и возможность подбирать параметры индивидуально.</p>
+
+          <div class="device__grid">
+            <div class="dfeat reveal" data-delay="200">
+              <span class="dfeat__ico">❄</span>
+              <div><b data-i18n="d.1t">Мощное охлаждение</b><p data-i18n="d.1d">Процедура проходит комфортно</p></div>
+            </div>
+            <div class="dfeat reveal" data-delay="260">
+              <span class="dfeat__ico">◎</span>
+              <div><b data-i18n="d.2t">Насадки для разных зон</b><p data-i18n="d.2d">Точная работа даже на деликатных участках</p></div>
+            </div>
+            <div class="dfeat reveal" data-delay="320">
+              <span class="dfeat__ico">⚙</span>
+              <div><b data-i18n="d.3t">Гибкие настройки</b><p data-i18n="d.3d">Параметры под каждую клиентку</p></div>
+            </div>
+            <div class="dfeat reveal" data-delay="380">
+              <span class="dfeat__ico">⌕</span>
+              <div><b data-i18n="d.4t">Анализатор кожи</b><p data-i18n="d.4d">Оценка кожи и волос перед сеансом</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КАК ПРОХОДИТ ===== -->
+    <section class="section steps-section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal" data-i18n="steps.eyebrow">Процесс</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="steps.title">Как проходит <em>процедура</em></h2>
+        </div>
+        <div class="steps">
+          <div class="steps__line"><span id="stepsProgress"></span></div>
+          <div class="step reveal" data-delay="0">
+            <div class="step__num">01</div>
+            <h3 data-i18n="s.1t">Консультация</h3>
+            <p data-i18n="s.1d">Бесплатно. Отвечаем на вопросы и рассказываем о подготовке.</p>
+          </div>
+          <div class="step reveal" data-delay="150">
+            <div class="step__num">02</div>
+            <h3 data-i18n="s.2t">Анализ</h3>
+            <p data-i18n="s.2d">Проверяем кожу и волоски анализатором.</p>
+          </div>
+          <div class="step reveal" data-delay="300">
+            <div class="step__num">03</div>
+            <h3 data-i18n="s.3t">Процедура</h3>
+            <p data-i18n="s.3d">Подбираем параметры и бережно обрабатываем каждую зону.</p>
+          </div>
+          <div class="step reveal" data-delay="450">
+            <div class="step__num">04</div>
+            <h3 data-i18n="s.4t">Гладкая кожа</h3>
+            <p data-i18n="s.4d">Рекомендации по уходу и план следующих сеансов.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЦЕНЫ ===== -->
+    <section class="section prices" id="prices">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal" data-i18n="prices.eyebrow">Цены</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="prices.title">Специальные <em>цены</em></h2>
+        </div>
+
+        <div class="plans">
+          <div class="plan reveal tilt" data-delay="0">
+            <span class="plan__name" data-i18n="p.1n">Знакомство</span>
+            <div class="plan__price"><b data-i18n="p.free">Бесплатно</b></div>
+            <ul>
+              <li data-i18n="p.1a">Консультация специалиста</li>
+              <li data-i18n="p.1b">Анализ кожи и волос</li>
+              <li data-i18n="p.1c">Подбор курса и подготовка</li>
+            </ul>
+            <a href="#booking" class="btn btn--ghost btn--block" data-plan="consult" data-i18n="cta.choose">Выбрать</a>
+          </div>
+          <div class="plan reveal tilt" data-delay="120">
+            <span class="plan__name" data-i18n="p.2n">Любые 5 зон</span>
+            <div class="plan__price"><b>499 000</b> <small data-i18n="currency">сум</small></div>
+            <ul>
+              <li data-i18n="p.2a">5 зон на ваш выбор</li>
+              <li data-i18n="p.2b">Индивидуальные параметры</li>
+              <li data-i18n="p.2c">Аппарат VelWatt (США)</li>
+            </ul>
+            <a href="#zones" class="btn btn--ghost btn--block" data-i18n="p.2btn">Собрать зоны</a>
+          </div>
+          <div class="plan plan--hot reveal tilt" data-delay="240">
+            <span class="plan__tag" data-i18n="p.hit">Хит</span>
+            <span class="plan__name" data-i18n="p.3n">Всё тело</span>
+            <div class="plan__price"><b>599 000</b> <small data-i18n="currency">сум</small></div>
+            <ul>
+              <li data-i18n="p.3a">Все зоны тела за один визит</li>
+              <li data-i18n="p.3b">Анализ кожи перед сеансом</li>
+              <li data-i18n="p.3c">Гарантия результата</li>
+            </ul>
+            <a href="#booking" class="btn btn--light btn--block btn--glow" data-plan="body" data-i18n="cta.choose">Выбрать</a>
+          </div>
+        </div>
+        <p class="prices__note reveal" data-i18n="prices.note">* Акционные цены. Актуальную стоимость уточняйте в Direct или Telegram.</p>
+      </div>
+    </section>
+
+    <!-- ===== ОТЗЫВЫ ===== -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal" data-i18n="reviews.eyebrow">Отзывы</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="reviews.title">Что говорят <em>клиентки</em></h2>
+        </div>
+
+        <div class="slider reveal" data-delay="150">
+          <div class="slider__track" id="sliderTrack">
+            <div class="review">
+              <div class="review__stars">★★★★★</div>
+              <p data-i18n="r.1">Здесь будет реальный отзыв клиентки. Пришлите скриншоты отзывов — вставим их.</p>
+              <div class="review__author"><span class="avatar">R</span><div><b data-i18n="r.name">Имя клиентки</b><small>Instagram</small></div></div>
+            </div>
+            <div class="review">
+              <div class="review__stars">★★★★★</div>
+              <p data-i18n="r.2">Второй отзыв — например, о том, как прошла первая процедура и какое было охлаждение.</p>
+              <div class="review__author"><span class="avatar">U</span><div><b data-i18n="r.name">Имя клиентки</b><small>Instagram</small></div></div>
+            </div>
+            <div class="review">
+              <div class="review__stars">★★★★★</div>
+              <p data-i18n="r.3">Третий отзыв — о результате после курса и атмосфере студии.</p>
+              <div class="review__author"><span class="avatar">B</span><div><b data-i18n="r.name">Имя клиентки</b><small>Instagram</small></div></div>
+            </div>
+          </div>
+          <div class="slider__dots" id="sliderDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <div class="section__head section__head--left">
+          <span class="eyebrow reveal" data-i18n="faq.eyebrow">Вопросы</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="faq.title">Часто <em>спрашивают</em></h2>
+          <p class="reveal" data-delay="200" data-i18n="faq.text">Не нашли ответ? Напишите нам в Instagram или Telegram.</p>
+          <div class="faq__btns reveal" data-delay="300">
+            <a href="https://t.me/rubis_laser" target="_blank" rel="noopener" class="btn btn--small btn--primary">Telegram</a>
+            <a href="https://www.instagram.com/rubis_laser/" target="_blank" rel="noopener" class="btn btn--small btn--ghost">Instagram</a>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="acc reveal">
+            <button class="acc__q"><span data-i18n="q.1">Сколько нужно процедур?</span><i></i></button>
+            <div class="acc__a"><p data-i18n="a.1">Количество сеансов зависит от зоны, типа кожи и волос. Точный план составим на бесплатной консультации после анализа.</p></div>
+          </div>
+          <div class="acc reveal" data-delay="80">
+            <button class="acc__q"><span data-i18n="q.2">Это больно?</span><i></i></button>
+            <div class="acc__a"><p data-i18n="a.2">Аппарат VelWatt оснащён мощной системой охлаждения, поэтому процедура проходит комфортно.</p></div>
+          </div>
+          <div class="acc reveal" data-delay="160">
+            <button class="acc__q"><span data-i18n="q.3">Мне можно на лазер? Загар, тату, светлые волосы…</span><i></i></button>
+            <div class="acc__a"><p data-i18n="a.3">Мы всегда начинаем с оценки кожи и волос. На консультации скажем, подходит ли вам процедура сейчас или её лучше немного отложить.</p></div>
+          </div>
+          <div class="acc reveal" data-delay="240">
+            <button class="acc__q"><span data-i18n="q.4">Почему после 10 сеансов волосы растут?</span><i></i></button>
+            <div class="acc__a"><p data-i18n="a.4">Важны аппарат, правильные интервалы между процедурами и работа специалиста. Расскажем, на что обратить внимание, и разберём вашу ситуацию.</p></div>
+          </div>
+          <div class="acc reveal" data-delay="320">
+            <button class="acc__q"><span data-i18n="q.5">Какая гарантия?</span><i></i></button>
+            <div class="acc__a"><p data-i18n="a.5">Мы гарантируем результат — или вернём деньги. Условия подробно расскажем на консультации.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЗАПИСЬ ===== -->
+    <section class="section booking" id="booking">
+      <div class="container">
+        <div class="booking__card reveal">
+          <div class="booking__glow"></div>
+          <svg class="booking__spark" viewBox="0 0 122 140"><use href="#spark" width="122" height="140" /></svg>
+          <div class="booking__info">
+            <span class="eyebrow eyebrow--light" data-i18n="booking.eyebrow">Запись</span>
+            <h2 data-i18n-html="booking.title">Консультация — <em>бесплатно</em></h2>
+            <p data-i18n="booking.text">Оставьте заявку — мы свяжемся с вами, ответим на вопросы и подберём удобное время.</p>
+            <div class="booking__alt">
+              <span data-i18n="booking.or">или напишите нам:</span>
+              <a href="https://t.me/rubis_laser" target="_blank" rel="noopener">Telegram</a>
+              <a href="https://www.instagram.com/rubis_laser/" target="_blank" rel="noopener">Instagram</a>
+            </div>
+          </div>
+          <form class="form" id="form">
+            <label class="field">
+              <input type="text" required placeholder=" " />
+              <span data-i18n="form.name">Ваше имя</span>
+            </label>
+            <label class="field">
+              <input type="tel" required placeholder=" " value="+998 " />
+              <span data-i18n="form.phone">Телефон</span>
+            </label>
+            <label class="field field--select">
+              <select required id="formService">
+                <option value="" data-i18n="form.s0">Что вас интересует?</option>
+                <option value="consult" data-i18n="form.s1">Бесплатная консультация</option>
+                <option value="zones5" data-i18n="form.s2">Любые 5 зон — 499 000 сум</option>
+                <option value="body" data-i18n="form.s3">Всё тело — 599 000 сум</option>
+              </select>
+            </label>
+            <div class="form__zones" id="formZones"></div>
+            <button type="submit" class="btn btn--light btn--block magnetic" data-i18n="cta.send">Отправить заявку</button>
+            <div class="form__success" id="formSuccess">
+              <span>✓</span>
+              <p data-i18n="form.ok">Спасибо! Мы скоро свяжемся с вами.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЛОКАЦИЯ ===== -->
+    <section class="section location" id="contacts">
+      <div class="container location__inner">
+        <div class="location__info">
+          <span class="eyebrow reveal" data-i18n="loc.eyebrow">Как нас найти</span>
+          <h2 class="section__title reveal" data-delay="100" data-i18n-html="loc.title">Ждём вас в <em>Rubis</em></h2>
+          <div class="loc-item reveal" data-delay="150">
+            <span class="loc-item__ico">📍</span>
+            <div><b data-i18n="loc.addr">Ташкент, Кичик Мирабад, 6</b><small data-i18n="loc.addr2">Soho Ivliva</small></div>
+          </div>
+          <div class="loc-item reveal" data-delay="200">
+            <span class="loc-item__ico">💌</span>
+            <div><b data-i18n="loc.book">Запись в Direct и Telegram</b><small>@rubis_laser</small></div>
+          </div>
+          <div class="location__btns reveal" data-delay="250">
+            <a class="btn btn--primary btn--small" target="_blank" rel="noopener" href="https://yandex.uz/maps/?text=%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%9A%D0%B8%D1%87%D0%B8%D0%BA%20%D0%9C%D0%B8%D1%80%D0%B0%D0%B1%D0%B0%D0%B4%2C%206" data-i18n="loc.yandex">Яндекс Карты</a>
+            <a class="btn btn--ghost btn--small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%9A%D0%B8%D1%87%D0%B8%D0%BA%20%D0%9C%D0%B8%D1%80%D0%B0%D0%B1%D0%B0%D0%B4%2C%206">Google Maps</a>
+          </div>
+        </div>
+        <div class="map reveal" data-delay="150">
+          <iframe title="map" loading="lazy" src="https://maps.google.com/maps?q=%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%9A%D0%B8%D1%87%D0%B8%D0%BA%20%D0%9C%D0%B8%D1%80%D0%B0%D0%B1%D0%B0%D0%B4%2C%206&z=16&output=embed"></iframe>
+          <div class="map__pin"><svg viewBox="0 0 122 140"><use href="#spark" width="122" height="140" /></svg></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== ПОДВАЛ ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="#top" class="logo logo--light" aria-label="Rubis Laser Studio">
+          <svg viewBox="0 0 870 460"><use href="#logo" width="870" height="460" /></svg>
+        </a>
+        <p data-i18n="footer.text">Студия лазерной эпиляции только для девушек. Гладкая кожа — с заботой.</p>
+      </div>
+      <div class="footer__col">
+        <h4 data-i18n="footer.contacts">Контакты</h4>
+        <p data-i18n="loc.addr">Ташкент, Кичик Мирабад, 6</p>
+        <p data-i18n="footer.hours">По предварительной записи</p>
+      </div>
+      <div class="footer__col">
+        <h4 data-i18n="footer.social">Мы в соцсетях</h4>
+        <div class="socials">
+          <a href="https://www.instagram.com/rubis_laser/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg></a>
+          <a href="https://t.me/rubis_laser" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l8-6"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Rubis Laser Studio</span>
+      <span data-i18n="footer.rights">Все права защищены</span>
+    </div>
+  </footer>
+
+  <!-- Нижняя панель на телефоне -->
+  <div class="mobile-bar" id="mobileBar">
+    <a href="https://t.me/rubis_laser" target="_blank" rel="noopener" class="mobile-bar__tg">
+      <svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/></svg> Telegram
+    </a>
+    <a href="#booking" class="mobile-bar__book" data-i18n="cta.book">Записаться</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
